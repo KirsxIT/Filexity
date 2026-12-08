@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns1="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:ns2="http://www.inkscape.org/namespaces/inkscape" xmlns:ns4="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" viewBox="0 0 32 32" version="1.1" id="svg4" ns1:docname="file_type_csv.svg" ns2:version="1.4.3 (0d15f75, 2025-12-25)">
+  <defs id="defs4" />
+  <ns1:namedview id="namedview4" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" ns2:showpageshadow="2" ns2:pageopacity="0.0" ns2:pagecheckerboard="0" ns2:deskcolor="#d1d1d1" ns2:zoom="16.4375" ns2:cx="15.969582" ns2:cy="15.847909" ns2:window-width="1366" ns2:window-height="705" ns2:window-x="1358" ns2:window-y="-8" ns2:window-maximized="1" ns2:current-layer="svg4" />
+  <title id="title1">file_type_text</title>
+  <path d="M22.038,2H6.375a1.755,1.755,0,0,0-1.75,1.75v24.5A1.755,1.755,0,0,0,6.375,30h19.25a1.755,1.755,0,0,0,1.75-1.75V6.856Zm.525,2.844,1.663,1.531H22.563ZM6.375,28.25V3.75H20.813V8.125h4.813V28.25Z" style="fill:#bfbfbf;fill-opacity:1" id="path1" />
+  <g id="g4" style="stroke:none;stroke-opacity:1;fill:#a1a1a1;fill-opacity:1">
+    <rect x="8.125" y="15.097" width="13.076" height="1.75" style="fill:#a1a1a1;stroke:none;stroke-opacity:1;fill-opacity:1" id="rect1" />
+    <rect x="8.125" y="24.439" width="9.762" height="1.75" style="fill:#a1a1a1;stroke:none;stroke-opacity:1;fill-opacity:1" id="rect2" />
+    <rect x="8.125" y="19.763" width="15.75" height="1.75" style="fill:#a1a1a1;stroke:none;stroke-opacity:1;fill-opacity:1" id="rect3" />
+    <rect x="8.125" y="10.23" width="15.75" height="1.75" style="fill:#a1a1a1;stroke:none;stroke-opacity:1;fill-opacity:1" id="rect4" />
+  </g>
+  <metadata id="metadata4">
+    <rdf:RDF>
+      <ns4:Work rdf:about="">
+        <dc:title>file_type_text</dc:title>
+      </ns4:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>
