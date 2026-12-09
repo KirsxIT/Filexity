@@ -80,6 +80,8 @@ The Windows executable is created at `target\release\filexity.exe`.
 ## License
 [](./README.md#license)
 
+MIT License 
+
 No project-level license has been selected yet. The MIT license in
 `assets/vscode-icons/LICENSE.txt` applies to those bundled icons only. Add the
 project's chosen license before publishing.
